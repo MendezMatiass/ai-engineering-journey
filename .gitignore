@@ -17,4 +17,7 @@ __pycache__/
 # Secretos (claves de API)
 .env
 
-
+datos/
+*.parquet
+*.safetensors
+*.pt
